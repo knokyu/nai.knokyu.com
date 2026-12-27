@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- meta -->
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nai</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./res/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./res/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./res/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./res/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+    <!-- styles -->
+    <link rel="stylesheet" href="./css/master.css">
+    <link rel="stylesheet" href="./css/index.css">
+
+    <!-- scripts -->
+    <script src="./js/master.js" defer></script>
+    <script src="./js/latest.js" defer></script>
+
+  </head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+        </ul>
+    </nav>
+    <main>  
+        <section id="sec1">
+            <article class="left-pane1">
+                <p>Nai ★</p>
+                <ul>
+                    <li><i class="fa-brands fa-discord"></i>  <a href="" class="copy-text" onclick="copyText(event, this)">nai.lg</a></li>
+                    <li>copies to clipboard</li>
+                    <script>
+                        function copyText(event, element) {
+                        event.preventDefault();
+                        
+                        // Grabs the visible text inside the <a> tag instead of the href
+                        const textToCopy = element.textContent.trim();
+                        
+                        navigator.clipboard.writeText(textToCopy).then(() => {
+                            element.classList.add("copied");
+                            
+                            setTimeout(() => {
+                            element.classList.remove("copied");
+                            }, 1500);
+                        });
+                        }
+                    </script>
+                    <!-- <li><i class="fa-brands fa-tiktok"></i>  <a href=""></a></li>
+                    <li><i class="fa-brands fa-twitch"></i>  <a href=""></a></li>
+                    <li><i class="fa-brands fa-youtube"></i>  <a href=""></a></li> -->
+                </ul>
+            </article>
+            <div class="right-pane1">
+                <img src="./res/envy.png" alt="nai">
+            </div>
+        </section>
+        <section id="sec2">
+
+        </section>
+    </main>
+    <footer>
+        Discord: @nai.lg
+    </footer>
+</body>
+</html>

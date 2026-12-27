@@ -1,0 +1,105 @@
+body{
+    background-color: brown;
+}
+
+main{
+    background-color: aliceblue;
+}
+
+#sec1{
+  color: #000000;
+  font-family: "RockoFLF", Arial, Helvetica, sans-serif;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.left-pane1{
+    float: left;
+    width: 40vw;
+}
+
+.left-pane1 p{
+    font-size: 5vh;
+}
+
+.left-pane1 li{
+  display: block;
+  padding: 10px;
+}
+
+.left-pane1 li a{
+  color: #ffffff;
+  font-size: 2vh;
+  padding: 0 10px;
+  background: #55060656;
+  border: solid 5px #000000;
+  border-radius: 50px;
+}
+
+.left-pane1 li a:hover{
+  background-color: #ee2121;
+}
+
+.right-pane1{
+    float: left;
+    width: 40vw;
+}
+
+.right-pane1 img{
+    float: left;
+     width: 100%;
+}
+
+#sec2{
+  color: #fff;
+  background-color: #000000;
+  font-family: "RockoFLF", Arial, Helvetica, sans-serif;
+  height: 25vh;
+  display: flex;
+}
+
+@media screen and (max-width: 1000px) {
+  nav{
+    display: none;
+  }
+  nav ul{
+    float: left;
+  }
+  main{
+    width: 100vw;
+    overflow: hidden;
+    background-image: url('../res/envy.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.747);
+    background-blend-mode: multiply;
+  }
+  footer{
+    display: none;
+  }
+    #sec1 {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        height: 100vh;
+    }
+    .left-pane1{
+        color: #fff;
+        z-index: 100;
+        width: 100%;
+    }
+    .left-pane1 li a{
+        color: #ffffff;
+        font-size: 2vh;
+        padding: 0 10px;
+        background: none;
+        border: none;
+        border-radius: none;
+    }
+    .right-pane1{
+        display: none;
+    }
+}
